@@ -1,0 +1,15 @@
+
+/* Game */
+
+.game-box {
+    background-color: #303030;
+    padding: 30px;
+    text-align: center;
+    max-width: 600px;
+    margin: auto;
+}
+
+.game-box input {
+    width: 150px;
+    padding: 10px;
+}

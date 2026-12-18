@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+
+    <!-- CSS files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/game.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Bo Lei</h2>
+    </header>
+
+    <main>
+
+        <h1>Number Guessing Game</h1>
+
+        <div class="game-box">
+
+            <h2>Guess the Number</h2>
+
+            <!-- Game rules -->
+
+            <p>Guess a number between 1 and 20.</p>
+            <p>You have 5 attempts.</p>
+
+            <!-- Show attempts and score -->
+
+            <p>Attempts: <span id="attempts">0</span> / 5</p>
+
+            <p>Score: <span id="score">0</span></p>
+
+            <!-- Player input -->
+
+            <input type="text" id="guess" placeholder="Enter a number">
+
+            <button id="guessButton">Guess</button>
+
+            <!-- Show the game result -->
+
+            <p id="message">Good luck!</p>
+
+            <button id="restartButton">Restart Game</button>
+
+        </div>
+
+        <p>
+            <a class="button" href="index.html">Back to Home</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bo Lei</p>
+    </footer>
+
+    <!-- Game script -->
+    <script src="js/game.js"></script>
+
+</body>
+</html>

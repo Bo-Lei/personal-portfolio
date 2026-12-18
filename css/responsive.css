@@ -1,0 +1,18 @@
+
+/* Mobile Layout */
+
+@media (max-width: 700px) {
+
+    .intro {
+        flex-direction: column;
+    }
+
+    .skills {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+}
