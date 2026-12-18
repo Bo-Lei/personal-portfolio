@@ -21,6 +21,20 @@ Bo Lei
 - Number Guessing Game
 - Contact Me
 
+## Features
+
+- Responsive website
+- Number guessing game
+- Contact form validation
+
+## Website
+
+https://bo-lei.github.io/personal-portfolio/
+
+## Game
+
+https://bo-lei.github.io/personal-portfolio/game.html
+
 ## How to Run
 
 Open index.html in a web browser.
